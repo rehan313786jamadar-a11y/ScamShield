@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScamShield | Cyber Safety</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">🛡️ ScamShield</a>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#checker">Checker</a>
+    <a href="#urlChecker">URL Check</a>
+    <a href="#awareness">Awareness</a>
+    <a href="#assistant">Assistant</a>
+    <a href="#history">History</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">YOUR DIGITAL SAFETY PARTNER</span>
+    <h1>Stay Smart.<br><span>Stay Scam-Free.</span></h1>
+    <p>Identify suspicious messages, check URLs and protect
+       yourself from online fraud.</p>
+    <a href="#checker" class="primary-btn">Check a Message →</a>
+  </div>
+  <div class="hero-icon">🛡️</div>
+</section>
+
+<main>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section">
+  <div class="section-heading">
+    <span class="tag">PROJECT OVERVIEW</span>
+    <h2>Security Dashboard</h2>
+    <p>Your cyber safety analysis statistics.</p>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <span>📊</span>
+      <h3 id="totalScans">0</h3>
+      <p>Total Scans</p>
+    </div>
+    <div class="stat-card">
+      <span>🚨</span>
+      <h3 id="highScans">0</h3>
+      <p>High Risk</p>
+    </div>
+    <div class="stat-card">
+      <span>⚠️</span>
+      <h3 id="mediumScans">0</h3>
+      <p>Medium Risk</p>
+    </div>
+    <div class="stat-card">
+      <span>✅</span>
+      <h3 id="lowScans">0</h3>
+      <p>Low Detected Risk</p>
+    </div>
+  </div>
+  <p class="privacy-note">Statistics are based on scans saved in this browser.</p>
+</section>
+
+<!-- MESSAGE CHECKER -->
+<section id="checker" class="section">
+  <div class="section-heading">
+    <span class="tag">SMART MESSAGE ANALYSIS</span>
+    <h2>Scam Message Checker</h2>
+    <p>Paste a suspicious message to check its warning signs.</p>
+  </div>
+
+  <div class="checker-card">
+    <label for="message">Enter your message</label>
+    <textarea id="message" placeholder="Paste your suspicious message here..."></textarea>
+
+    <div class="button-row">
+      <button class="primary-btn" id="analyzeBtn">🔍 Analyze Message</button>
+      <button class="secondary-btn" id="clearBtn">Clear</button>
+    </div>
+
+    <div id="result" class="result hidden" aria-live="polite">
+      <h3 id="riskTitle"></h3>
+      <div class="score-track">
+        <div id="scoreBar"></div>
+      </div>
+      <p id="scoreText"></p>
+      <h4>Warning signs found:</h4>
+      <ul id="warningList"></ul>
+      <p id="advice" class="advice"></p>
+    </div>
+    <p class="privacy-note">🔒 Analysis happens in your browser. Message content is not uploaded.</p>
+  </div>
+</section>
+
+<!-- URL CHECKER -->
+<section id="urlChecker" class="section">
+  <div class="section-heading">
+    <span class="tag">LINK SECURITY ANALYSIS</span>
+    <h2>URL Safety Checker</h2>
+    <p>Check a link for common suspicious patterns before visiting it.</p>
+  </div>
+
+  <div class="checker-card">
+    <label for="urlInput">Enter website URL</label>
+    <input type="text" id="urlInput"
+      placeholder="Example: https://example.com">
+
+    <div class="button-row">
+      <button class="primary-btn" id="urlAnalyzeBtn">🔍 Check URL</button>
+      <button class="secondary-btn" id="urlClearBtn">Clear</button>
+    </div>
+
+    <div id="urlResult" class="result hidden" aria-live="polite">
+      <h3 id="urlRiskTitle"></h3>
+      <p id="urlScoreText"></p>
+      <h4>Findings:</h4>
+      <ul id="urlWarnings"></ul>
+      <p id="urlAdvice" class="advice"></p>
+    </div>
+
+    <p class="privacy-note">This is a basic pattern checker, not a real-time website reputation service.</p>
+  </div>
+</section>
+
+<!-- AWARENESS -->
+<section id="awareness" class="section">
+  <div class="section-heading">
+    <span class="tag">KNOW THE RISKS</span>
+    <h2>Common Online Scams</h2>
+    <p>Learn about different types of online fraud.</p>
+  </div>
+
+  <div class="cards">
+    <article class="info-card">
+      <div class="card-icon">📱</div>
+      <h3>UPI Scams</h3>
+      <p>Fraudsters may trick people into approving unwanted payment requests.</p>
+    </article>
+
+    <article class="info-card">
+      <div class="card-icon">🎣</div>
+      <h3>Phishing</h3>
+      <p>Fake messages or websites try to steal passwords and personal information.</p>
+    </article>
+
+    <article class="info-card">
+      <div class="card-icon">💼</div>
+      <h3>Job Scams</h3>
+      <p>Fake recruiters may demand money or personal information.</p>
+    </article>
+
+    <article class="info-card">
+      <div class="card-icon">🏦</div>
+      <h3>Banking Scams</h3>
+      <p>Fake bank alerts may pressure users to share OTPs or PINs.</p>
+    </article>
+
+    <article class="info-card">
+      <div class="card-icon">🎁</div>
+      <h3>Lottery Scams</h3>
+      <p>Fake prize messages may ask for a fee before releasing a reward.</p>
+    </article>
+
+    <article class="info-card">
+      <div class="card-icon">🤖</div>
+      <h3>AI Impersonation</h3>
+      <p>Scammers may imitate someone's voice or identity.</p>
+    </article>
+  </div>
+</section>
+
+<!-- SAFETY TIPS -->
+<section class="section tips-section">
+  <div class="section-heading">
+    <span class="tag">PROTECT YOURSELF</span>
+    <h2>5 Golden Safety Rules</h2>
+  </div>
+  <div class="tips">
+    <p>✅ Never share your OTP or UPI PIN.</p>
+    <p>✅ Verify payment requests before approving.</p>
+    <p>✅ Avoid unknown links and attachments.</p>
+    <p>✅ Never pay money to receive a guaranteed job or prize.</p>
+    <p>✅ Verify suspicious calls using official contact details.</p>
+  </div>
+</section>
+
+<!-- CYBER ASSISTANT -->
+<section id="assistant" class="section">
+  <div class="section-heading">
+    <span class="tag">CYBER HELP DESK</span>
+    <h2>Cyber Safety Assistant 🤖</h2>
+    <p>Ask questions about online safety.</p>
+  </div>
+
+  <div class="checker-card chat-card">
+    <div id="chatMessages" class="chat-messages" aria-live="polite">
+      <div class="bot-message">
+        Hello! I am ScamShield Assistant.
+        Ask me about OTP, phishing, UPI fraud or cybercrime reporting.
+      </div>
+    </div>
+
+    <label for="chatInput">Your question</label>
+    <input type="text" id="chatInput" placeholder="Ask a cyber safety question...">
+
+    <div class="button-row">
+      <button class="primary-btn" id="chatSendBtn">Send Message ➤</button>
+    </div>
+  </div>
+</section>
+
+<!-- SCAN HISTORY -->
+<section id="history" class="section">
+  <div class="section-heading">
+    <span class="tag">PREVIOUS ANALYSIS</span>
+    <h2>Scan History</h2>
+    <p>View your previously saved message and URL analysis records.</p>
+  </div>
+
+  <div class="checker-card">
+    <div class="history-header">
+      <h3>Recent Scans</h3>
+      <button id="clearHistoryBtn" class="secondary-btn">Clear History</button>
+    </div>
+    <div id="historyList">
+      <p class="empty-history">No scans yet. Analyze a message or URL first.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="section">
+  <div class="section-heading">
+    <span class="tag">TEST YOUR KNOWLEDGE</span>
+    <h2>Cyber Safety Quiz</h2>
+  </div>
+
+  <div class="quiz-card">
+    <h3 id="question"></h3>
+    <div id="options" class="options"></div>
+    <p id="quizFeedback" aria-live="polite"></p>
+    <button id="nextBtn" class="primary-btn" disabled>Next Question →</button>
+    <p id="quizProgress"></p>
+  </div>
+</section>
+
+<!-- HELP -->
+<section id="help" class="section help-section">
+  <div class="section-heading">
+    <span class="tag">INDIA CYBER HELP</span>
+    <h2>Need Cybercrime Help?</h2>
+    <p>If you experience cyber financial fraud, report it promptly.</p>
+  </div>
+
+  <div class="help-card">
+    <h3>📞 National Cyber Crime Helpline</h3>
+    <p class="helpline">1930</p>
+    <p>For reporting cyber financial fraud in India.</p>
+    <a href="https://cybercrime.gov.in/"
+       target="_blank" rel="noopener noreferrer"
+       class="primary-btn">Official Cyber Crime Portal ↗️</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h3>🛡️ ScamShield</h3>
+  <p>Think Before You Click. Stay Cyber Safe.</p>
+  <p class="footer-small">College Mini Project | Cyber Security Awareness</p>
+  <p class="footer-small">Educational prototype. Analysis is not a guarantee.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
